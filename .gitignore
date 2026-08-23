@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.memories/
+.langgraph_api/
+.flet-tmp/
+*.log
+build/
+dist/
+*.egg-info/

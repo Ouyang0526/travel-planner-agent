@@ -1,0 +1,33 @@
+[project]
+name = "travel-planner-agent"
+version = "0.1.0"
+description = "A connected travel-planning agent with user-scoped long-term memory."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=0.5",
+    "flet[all]==0.86.1",
+    "flet-webview==0.86.1",
+    "httpx>=0.27",
+    "langchain-mcp-adapters>=0.2.0",
+    "langchain-openai>=1.0",
+    "langgraph>=1.0",
+    "langgraph-sdk>=0.1.40",
+    "langmem>=0.0.30",
+    "pydantic>=2.10",
+    "python-dotenv>=1.0.1",
+]
+
+[build-system]
+requires = ["setuptools>=73.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["memory_graph", "chatbot", "travel_app", "travel_domain"]
+
+[tool.setuptools.package-dir]
+memory_graph = "src/memory_graph"
+chatbot = "src/chatbot"
+travel_app = "src/travel_app"
+travel_domain = "src/travel_domain"
